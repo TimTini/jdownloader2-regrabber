@@ -1,0 +1,11 @@
+.cursor/
+*.local.*
+*.local
+.env
+.env.*
+!.env.example
+Thumbs.db
+Desktop.ini
+*.bak
+*.bak-*
+.DS_Store
